@@ -1,0 +1,105 @@
+/* Navbar Styles */
+.navbar {
+    padding: 8px 20px; /* Slightly reduce padding */
+    min-height: 60px; /* Set a consistent height */
+    background-color: #B1E5D8 !important; /* Keep your color */
+  }
+  
+  /* Logo */
+  .navbar-brand img {
+    height: 35px; /* Adjust logo size */
+  }
+  
+  /* Navbar Links */
+  .navbar-nav .nav-item {
+    margin: 0 10px;
+  }
+  
+  .navbar-nav .nav-link {
+    color: black !important;
+    font-weight: 500;
+  }
+  
+  /* Search & Location Bar */
+  .search-container {
+    position: relative;
+   width: 100%;
+   max-width: 400px;
+   margin-bottom: 10px;
+  }
+  
+  .search-input {
+    width: 100%;
+    height: 36px; /* Ensure uniform height */
+    padding: 8px 15px 8px 40px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    border: 1px solid transparent;
+    transition: border 0.3s ease;
+    color: black;
+  }
+  
+  .search-input::placeholder {
+    color: black;
+  }
+  
+  .search-input:hover {
+    border: 1px solid black;
+  }
+  
+  .input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: black;
+  }
+  
+  /* Cart & Profile Icons */
+  .nav-link svg {
+    font-size: 24px;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 992px) { /* Tablets & Phones */
+    .search-container {
+      width: 90%;
+      max-width: none;
+    }
+  }
+  
+  @media (max-width: 768px) { /* Mobile */
+    .navbar {
+      text-align: center;
+    }
+  
+    .navbar-toggler {
+      margin: auto;
+    }
+  
+    .search-container {
+      width: 100%;
+    }
+  
+    .navbar-collapse {
+      padding: 10px 20px;
+      transition: height 0.3s ease-in-out;
+    }
+    
+  
+    .d-flex.mt-2 {
+      justify-content: center;
+    }
+  }
+  
+  /* Hamburger Menu Styles */
+  .navbar-toggler {
+    border: none;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+  }
+  
+  
+  
+  
